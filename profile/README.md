@@ -1,28 +1,26 @@
-# Build with IteraCompute
+# IteraCompute
 
-Start with free Qwen through an OpenAI-compatible API. Install dependencies, configure an IteraCompute key, and verify a non-empty reply.
+**English** · [简体中文](https://github.com/IteraCompute/.github/blob/main/profile/README.zh-CN.md) · [日本語](https://github.com/IteraCompute/.github/blob/main/profile/README.ja.md) · [한국어](https://github.com/IteraCompute/.github/blob/main/profile/README.ko.md) · [Español](https://github.com/IteraCompute/.github/blob/main/profile/README.es.md) · [Português](https://github.com/IteraCompute/.github/blob/main/profile/README.pt.md)
 
-| Project | Start here |
-| --- | --- |
-| [migration-kit](https://github.com/IteraCompute/migration-kit) | Python and TypeScript quickstarts plus two complete projects: a [text summarizer](https://github.com/IteraCompute/migration-kit/tree/main/examples/summarizer) and an [OpenCode coding task](https://github.com/IteraCompute/migration-kit/tree/main/examples/opencode). Includes run instructions, expected output, troubleshooting and an explicit [acceptance record](https://github.com/IteraCompute/migration-kit/blob/main/docs/acceptance.md). |
-| [pricing](https://github.com/IteraCompute/pricing) | A Python CLI for inspecting the public model catalog and pricing metadata. Check the [official pricing page](https://iteracompute.com/pricing/) for current published rates. |
+IteraCompute runs inference infrastructure for open-weight AI models. Developers can call Qwen, DeepSeek, Kimi and other models through one OpenAI-compatible API. For teams that need dedicated capacity, we evaluate models, tune inference engines and deploy them for the team’s workload.
 
-API base URL: `https://api.iteracompute.com/v1` · Free model ID: `qwen/qwen3.8-27b` · Key: `ITERACOMPUTE_API_KEY`.
+[Compare models and prices](https://iteracompute.com/models/) · [Read the API docs](https://iteracompute.com/docs.html)
 
-Use exact API model IDs; do not add an `iteracompute/` prefix to API requests. Follow each coding tool's provider-selector rules separately.
+## Build with our tools
 
-[Create an API key](https://platform.iteracompute.com/api-keys) · [API documentation](https://iteracompute.com/docs.html) · [Integrations](https://iteracompute.com/integrations/) · [Free allowance and limits](https://iteracompute.com/free/)
+- [migration-kit](https://github.com/IteraCompute/migration-kit) — Run a first request in Python or TypeScript, then try the [text summarizer](https://github.com/IteraCompute/migration-kit/tree/main/examples/summarizer) or the [OpenCode example](https://github.com/IteraCompute/migration-kit/tree/main/examples/opencode).
+- [Agent Connect](https://github.com/IteraCompute/agent-connect/blob/main/README.en.md) — Connect coding tools such as Claude Code and Codex to a model API from your own machine.
+- [pricing](https://github.com/IteraCompute/pricing) — Inspect model IDs and published pricing from the command line.
 
-## Open weights from IteraCompute
+API endpoint `https://api.iteracompute.com/v1`
 
-[**IteraCompute Qwen3.8-27B NVFP4 — Deployment Edition**](https://huggingface.co/IteraCompute/Qwen3.8-27B-NVFP4) provides downloadable checkpoint weights. IteraCompute maintains the distribution and deployment documentation, preserving the original tensors and upstream licenses.
+[Example validation](https://github.com/IteraCompute/migration-kit/blob/main/docs/acceptance.md) · [Create an API key](https://platform.iteracompute.com/api-keys) · [Access and limits](https://iteracompute.com/free/) · [Integrations](https://iteracompute.com/integrations/)
 
-[Qwen4-27B NVFP4 toolkit](https://github.com/IteraCompute/qwen4-27b-nvfp4) remains a preparation project. The currently deployed and downloadable checkpoint is Qwen3.8-27B; Qwen4 weights have not been published.
+## Model weights and deployment
+
+- [Qwen3.8-27B NVFP4 · Deployment Edition](https://huggingface.co/IteraCompute/Qwen3.8-27B-NVFP4) — We maintain the deployment guide and distribute the original checkpoint under its upstream licenses.
+- [Qwen4-27B NVFP4](https://github.com/IteraCompute/qwen4-27b-nvfp4) — We are preparing a quantization workflow for Qwen4-27B. The repository contains tooling and documentation.
 
 ## Upstream contributions
 
-The forks below support IteraCompute provider integrations and directory submissions. Upstream authors retain ownership of their projects; the IteraCompute products and downloadable checkpoint are linked above.
-
-- Active provider work: [huggingface.js](https://github.com/IteraCompute/huggingface.js), [Vercel AI SDK](https://github.com/IteraCompute/ai), [LiteLLM](https://github.com/IteraCompute/litellm), and [LiteLLM docs](https://github.com/IteraCompute/litellm-docs).
-- Active directory submissions: [awesome-freellm-apis](https://github.com/IteraCompute/awesome-freellm-apis), [Free-LLM](https://github.com/IteraCompute/Free-LLM), [awesome-free-llm-apis-amardeeplakshkar](https://github.com/IteraCompute/awesome-free-llm-apis-amardeeplakshkar), [itsfree.ai](https://github.com/IteraCompute/itsfree.ai), and [free-llm-atlas](https://github.com/IteraCompute/free-llm-atlas).
-- Archived contribution history: [huggingface_hub](https://github.com/IteraCompute/huggingface_hub), [awesome-free-llm-apis](https://github.com/IteraCompute/awesome-free-llm-apis), and [Free-LLM-Collection](https://github.com/IteraCompute/Free-LLM-Collection). Their previous upstream proposals are closed; code and history remain available.
+We also contribute integrations and documentation to projects maintained by other teams. [Vercel AI SDK](https://github.com/vercel/ai/pull/23439) · [LiteLLM](https://github.com/BerriAI/litellm/pull/46837) · [Hugging Face JS](https://github.com/huggingface/huggingface.js/pull/2440)
