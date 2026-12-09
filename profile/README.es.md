@@ -1,58 +1,75 @@
 <div align="center">
 
-# IteraCompute
+<p align="center">
+  <a href="https://iteracompute.com/es/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IteraCompute/.github/main/assets/brand/iteracompute-wordmark-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IteraCompute/.github/main/assets/brand/iteracompute-wordmark-light.svg">
+      <img alt="IteraCompute" src="https://raw.githubusercontent.com/IteraCompute/.github/main/assets/brand/iteracompute-wordmark-light.svg" width="280">
+    </picture>
+  </a>
+</p>
 
-**Infraestructura de inferencia para modelos de IA de pesos abiertos y ecosistema de agentes auditado**
+**Infraestructura de inferencia open-weight · IteraBot Asistente IA de Escritorio · Ecosistema de Agentes Auditado**
 
 [English](https://github.com/IteraCompute) · [简体中文](https://github.com/IteraCompute/.github/blob/main/profile/README.zh-CN.md) · [日本語](https://github.com/IteraCompute/.github/blob/main/profile/README.ja.md) · [한국어](https://github.com/IteraCompute/.github/blob/main/profile/README.ko.md) · **Español** · [Português](https://github.com/IteraCompute/.github/blob/main/profile/README.pt.md)
 
-[![Modelos y Precios](https://img.shields.io/badge/Modelos_y_Precios-iteracompute.com-2563EB?style=for-the-badge)](https://iteracompute.com/es/models/)
-[![Documentación API](https://img.shields.io/badge/Docs_API-Compatible_OpenAI-0F172A?style=for-the-badge)](https://iteracompute.com/es/docs.html)
+[![Modelos y Precios](https://img.shields.io/badge/Modelos_y_Precios-iteracompute.com-087DFF?style=for-the-badge)](https://iteracompute.com/es/models/)
+[![Documentación API](https://img.shields.io/badge/Docs_API-Compatible_OpenAI-090D16?style=for-the-badge)](https://iteracompute.com/es/docs.html)
 [![Crear clave API](https://img.shields.io/badge/Crear_Clave_API-Platform-10B981?style=for-the-badge)](https://platform.iteracompute.com/api-keys)
-[![Agent Skills & MCP Hub](https://img.shields.io/badge/Agent_Skills_%26_MCP-650%2B_Auditados-7C3AED?style=for-the-badge)](https://github.com/IteraCompute/agent-skills-mcp)
+[![Agent Skills & MCP Hub](https://img.shields.io/badge/Skills_%26_MCP-707%2B_Auditados-6366F1?style=for-the-badge)](https://github.com/IteraCompute/agent-skills-mcp)
 
 </div>
 
 ---
 
-IteraCompute opera infraestructura de inferencia para modelos de IA de pesos abiertos. Accede a **Qwen**, **DeepSeek**, **Kimi** y otros modelos a través de una única API compatible con OpenAI, o trabaja con nuestro equipo en capacidad dedicada, evaluación de modelos, optimización del motor de inferencia y despliegue a medida.
+### 🌐 Familia de productos
 
-### ⚡ Inicio rápido (API compatible con OpenAI)
+| Producto | Función | Accesos |
+| --- | --- | --- |
+| **IteraCompute** | API unificada compatible con OpenAI para modelos de pesos abiertos (**DeepSeek**, **GLM**, **Kimi**, **Qwen**), enrutamiento Auto y clústeres GPU dedicados. | [Modelos](https://iteracompute.com/es/models/) · [Precios](https://iteracompute.com/es/pricing/) · [Auto](https://iteracompute.com/es/auto/) · [Docs API](https://iteracompute.com/es/docs.html) |
+| <img src="https://raw.githubusercontent.com/IteraCompute/.github/main/assets/brand/iterabot-app-icon.svg" width="22" align="absmiddle" alt="IteraBot" /> **IteraBot** | **Asistente IA de escritorio** — espacio de trabajo multiagente local-first con tareas paralelas, aprobación humana y soporte nativo para MCP y Skills. | [Lanzamientos oficiales](https://github.com/IteraCompute/IteraBot-Releases) |
 
-Punto de acceso: `https://api.iteracompute.com/v1`
+---
+
+### ⚡ Inicio rápido
 
 ```bash
+# API compatible con OpenAI (https://api.iteracompute.com/v1)
 curl https://api.iteracompute.com/v1/chat/completions \
   -H "Authorization: Bearer $ITERACOMPUTE_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model":"<MODEL_ID>","messages":[{"role":"user","content":"Hola desde IteraCompute"}]}'
-```
+  -d '{"model":"deepseek/deepseek-v4.1-flash","messages":[{"role":"user","content":"Hola desde IteraCompute"}]}'
 
-[Comparar modelos y precios](https://iteracompute.com/es/models/) · [Crear una clave de API](https://platform.iteracompute.com/api-keys) · [Consultar la documentación de la API](https://iteracompute.com/es/docs.html) · [Condiciones y límites de acceso](https://iteracompute.com/es/free/) · [Integraciones](https://iteracompute.com/integrations/)
+# Instalar un Skill auditado en una línea (707+ auditados · 115 amenazas bloqueadas)
+npx skills add IteraCompute/agent-skills-mcp --skill planning-with-files
+```
 
 ---
 
-### 🧩 Ecosistema Open-Source y herramientas para desarrolladores
+### 🧩 Ecosistema Open-Source
 
 | Repositorio | Descripción | Destacados |
 | --- | --- | --- |
-| 🛡️ **[agent-skills-mcp](https://github.com/IteraCompute/agent-skills-mcp)** | **Directorio auditado de 650+ AI Agent Skills y servidores MCP**, actualizado a diario en 70+ categorías especializadas (vídeo, diseño, programación, navegador, bases de datos, DevOps, seguridad, finanzas). | Escaneo estático + auditoría IA línea por línea · 4 idiomas · Issues y PRs abiertos |
-| 🔌 **[agent-connect](https://github.com/IteraCompute/agent-connect)** | Conector open-source para vincular herramientas como Claude Code y Codex a la API de tu elección desde tu propio equipo. | IteraCompute por defecto · interoperable con cualquier proveedor |
-| 🚀 **[migration-kit](https://github.com/IteraCompute/migration-kit)** | Ejemplos iniciales en Python, TypeScript y OpenCode para la API de IteraCompute. | [Resumen](https://github.com/IteraCompute/migration-kit/tree/main/examples/summarizer) · [OpenCode](https://github.com/IteraCompute/migration-kit/tree/main/examples/opencode) · [Pruebas](https://github.com/IteraCompute/migration-kit/blob/main/docs/acceptance.md) |
-| 💰 **[pricing](https://github.com/IteraCompute/pricing)** | Consulta identificadores de modelo y precios publicados desde la línea de comandos. | CLI ligero en Python |
-| 🖥️ **[IteraBot-Releases](https://github.com/IteraCompute/IteraBot-Releases)** | Instaladores oficiales de Windows x64 y actualizaciones integradas de IteraBot. | Canal oficial de distribución |
+| 🛡️ **[agent-skills-mcp](https://github.com/IteraCompute/agent-skills-mcp)** | **Directorio auditado de 707+ AI Agent Skills y servidores MCP** en 80+ dominios, actualizado a diario. | Escaneo estático + auditoría IA · `115` amenazas bloqueadas · CLI SHA-256 · 4 idiomas |
+| 🔌 **[agent-connect](https://github.com/IteraCompute/agent-connect)** | Conector open-source para vincular Claude Code y Codex a cualquier API compatible. | IteraCompute por defecto · interoperable |
+| 🖥️ **[IteraBot-Releases](https://github.com/IteraCompute/IteraBot-Releases)** | Instaladores oficiales de escritorio y actualizaciones integradas de **IteraBot**. | Canal oficial |
+| 🚀 **[migration-kit](https://github.com/IteraCompute/migration-kit)** | Plantillas iniciales en Python, TypeScript y OpenCode. | [Resumen](https://github.com/IteraCompute/migration-kit/tree/main/examples/summarizer) · [OpenCode](https://github.com/IteraCompute/migration-kit/tree/main/examples/opencode) |
+| 💰 **[pricing](https://github.com/IteraCompute/pricing)** | Consulta modelos y precios desde la terminal. | CLI ligero en Python |
 
 ---
 
-### 🧠 Pesos de modelos y despliegue
+### 🧠 Cuantización, post-entrenamiento e inferencia dedicada
 
-- **[Qwen3.8-27B NVFP4 · Deployment Edition](https://huggingface.co/IteraCompute/Qwen3.8-27B-NVFP4)** — Mantenemos la guía de despliegue y distribuimos los pesos originales bajo sus licencias de origen.
-- **[qwen4-27b-nvfp4](https://github.com/IteraCompute/qwen4-27b-nvfp4)** — Herramientas y documentación en preparación para la cuantización NVFP4 de Qwen4-27B.
+- **[qwen4-35b-a3b-quant](https://github.com/IteraCompute/qwen4-35b-a3b-quant)** — Kit reproducible de cuantización NVFP4 y MXFP4, notebooks H100 en Colab y validación para `Qwen/Qwen4-35B-A3B`.
+- **[iteracoder-4b-adaptive](https://github.com/IteraCompute/iteracoder-4b-adaptive)** — Post-entrenamiento SWE/código con pensamiento adaptativo (`LoRA SFT + ORPO`), fusión VLM/MTP y cuantización NVFP4/MXFP4 para `Qwen3.5-4B`.
+- **[Qwen3.8-27B NVFP4 · Deployment Edition](https://huggingface.co/IteraCompute/Qwen3.8-27B-NVFP4)** — Guía de despliegue y pesos en Hugging Face.
+- **[qwen4-27b-nvfp4](https://github.com/IteraCompute/qwen4-27b-nvfp4)** — Flujo comunitario de cuantización NVFP4 para `Qwen4-27B`.
 
 ---
 
-### 🤝 Contribuciones a otros proyectos
+### 🤝 Contribuciones upstream
 
-[![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-PR_%2323439-000000?style=flat-square&logo=vercel)](https://github.com/vercel/ai/pull/23439)
-[![LiteLLM](https://img.shields.io/badge/LiteLLM-PR_%2346837-1D4ED8?style=flat-square)](https://github.com/BerriAI/litellm/pull/46837)
+[![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-PR_%2323439-090D16?style=flat-square&logo=vercel)](https://github.com/vercel/ai/pull/23439)
+[![LiteLLM](https://img.shields.io/badge/LiteLLM-PR_%2346837-087DFF?style=flat-square)](https://github.com/BerriAI/litellm/pull/46837)
 [![Hugging Face JS](https://img.shields.io/badge/Hugging_Face_JS-PR_%232440-F59E0B?style=flat-square&logo=huggingface&logoColor=white)](https://github.com/huggingface/huggingface.js/pull/2440)
